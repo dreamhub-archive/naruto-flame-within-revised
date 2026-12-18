@@ -1,0 +1,53 @@
+// DM Environment file for Naruto Flame Within Revised.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "PNG"
+#define FILE_DIR "PNG/New login"
+// END_FILE_DIR
+
+// BEGIN_INCLUDE
+#include "Admin.dm"
+#include "BS.dm"
+#include "Bunshinsystem.dm"
+#include "chuunin.dm"
+#include "Clans-vars.dm"
+#include "Clans.dm"
+#include "clans2.dm"
+#include "Dog.dm"
+#include "guild.dm"
+#include "Itens.dm"
+#include "Itens2.dm"
+#include "Jutsus.dm"
+#include "Lag Defender.dm"
+#include "Login.dm"
+#include "missions.dm"
+#include "naruto way of the shinobi.dm"
+#include "Naruto.dm"
+#include "NPCs.dm"
+#include "objs.dm"
+#include "puppet.dm"
+#include "Sales Things.dm"
+#include "scoring.dm"
+#include "SDog.dm"
+#include "Spamguard.dm"
+#include "Steal.dm"
+#include "Summon.dm"
+#include "techs.dm"
+#include "turf.dm"
+#include "verbs.dm"
+#include "war.dm"
+#include "Interface.dmf"
+#include "Map3.dmp"
+// END_INCLUDE
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
