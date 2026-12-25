@@ -21,7 +21,7 @@ This is one of two preserved offshoots of **Naruto Way of the Shinobi (NWOTS)**,
 | **Contents** | 30 source files · 1 map · 562 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-flame-within-revised
+https://atomixentertainment.org/naruto-flame-within-revised
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
